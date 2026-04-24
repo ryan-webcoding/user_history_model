@@ -1,0 +1,8 @@
+clearml
+pandas
+numpy
+scikit-learn
+matplotlib
+joblib
+# optional, only if you want the LightGBM candidate model:
+# lightgbm
